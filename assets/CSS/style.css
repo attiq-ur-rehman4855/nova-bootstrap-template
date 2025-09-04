@@ -1,0 +1,99 @@
+.navBar .d-flex i:hover {
+  color: rgb(190, 188, 188);
+}
+.firstCol {
+  padding-left: 90px;
+  box-sizing: border-box;
+}
+.secondCol {
+  background: url(../images/Resturant/about.jpg), rgba(0, 0, 0, 0.507);
+  background-blend-mode: multiply;
+}
+/* service-section */
+.services-section .d-flex:hover {
+  cursor: pointer;
+}
+.services-section .d-flex:hover .title {
+  color: rgb(13, 88, 145);
+}
+/* image-section */
+.image-section {
+  background-image: url(../images/Nova/gallery-8-2.jpg);
+  height: auto;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+/* footer */
+.footer ul li:hover {
+  cursor: pointer;
+  color: #56b8e6;
+}
+/* Heading responsive */
+.main-heading {
+  font-size: 36px; /* default mobile */
+  font-weight: 700;
+}
+
+@media (min-width: 576px) {
+  .main-heading {
+    font-size: 42px;
+  }
+}
+
+@media (min-width: 768px) {
+  .main-heading {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 992px) {
+  .main-heading {
+    font-size: 60px;
+  }
+}
+
+/* Paragraph text responsive */
+.desc-text {
+  font-size: 14px;
+}
+
+@media (min-width: 576px) {
+  .desc-text {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  .desc-text {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 992px) {
+  .desc-text {
+    font-size: 18px;
+  }
+}
+.footer h2,
+.footer h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer p,
+.footer ul li {
+  font-size: 14px;
+  color: #333;
+}
+
+.footer i {
+  font-size: 16px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.footer i:hover {
+  background-color: #56b8e6 !important;
+  color: white;
+}
